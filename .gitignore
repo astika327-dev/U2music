@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# audio files (testing — served from cloud storage in production)
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.aac
+/public/audio/
+
+# IDE / editor
+.vscode/
+.idea/
+CLAUDE.md
